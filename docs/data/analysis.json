@@ -500,10 +500,10 @@
             "market_cap_usd_b": null,
             "fcf_usd_b": null
           },
-          "rating_score": 5,
+          "rating_score": 6,
           "rating_breakdown": {
             "grade": "Strong Buy",
-            "total": 5,
+            "total": 6,
             "weights": {
               "fund": 1.034,
               "momentum": 0.668,
@@ -528,11 +528,10 @@
                 ]
               },
               "timing": {
-                "score": 0,
-                "weighted": 0.0,
+                "score": 1,
+                "weighted": 1.3,
                 "reasons": [
-                  "20일 신고가 돌파",
-                  "P/E 41 고평가"
+                  "20일 신고가 돌파"
                 ]
               },
               "volume": {
@@ -1378,7 +1377,7 @@
           "timeframe": "ongoing",
           "trend_confidence": 80,
           "grade": "Strong Buy",
-          "rating_score": 5,
+          "rating_score": 6,
           "fundamentals_score": 8,
           "fundamentals": {
             "revenue_yoy_pct": 51.0,
@@ -7855,7 +7854,7 @@
           "timeframe": "short",
           "trend_confidence": 72,
           "grade": "Buy",
-          "rating_score": 2,
+          "rating_score": 3,
           "fundamentals_score": 8,
           "fundamentals": {
             "revenue_yoy_pct": null,
@@ -20423,7 +20422,7 @@
           "timeframe": "ongoing",
           "trend_confidence": 88,
           "grade": "Strong Buy",
-          "rating_score": 7,
+          "rating_score": 8,
           "fundamentals_score": 8,
           "fundamentals": {
             "revenue_yoy_pct": null,
@@ -22235,7 +22234,7 @@
           "timeframe": "ongoing",
           "trend_confidence": 87,
           "grade": "Strong Buy",
-          "rating_score": 7,
+          "rating_score": 5,
           "fundamentals_score": 7,
           "fundamentals": {
             "revenue_yoy_pct": null,
@@ -23052,7 +23051,7 @@
           "timeframe": "imminent",
           "trend_confidence": 70,
           "grade": "Strong Buy",
-          "rating_score": 5,
+          "rating_score": 6,
           "fundamentals_score": 8,
           "fundamentals": {
             "revenue_yoy_pct": null,
@@ -24348,7 +24347,7 @@
           "timeframe": "imminent",
           "trend_confidence": 78,
           "grade": "Strong Buy",
-          "rating_score": 7,
+          "rating_score": 5,
           "fundamentals_score": 6,
           "fundamentals": {
             "revenue_yoy_pct": null,
@@ -24434,7 +24433,7 @@
           "timeframe": "imminent",
           "trend_confidence": 80,
           "grade": "Strong Buy",
-          "rating_score": 5,
+          "rating_score": 6,
           "fundamentals_score": 8,
           "fundamentals": {
             "revenue_yoy_pct": null,
@@ -25902,7 +25901,7 @@
           "timeframe": "imminent",
           "trend_confidence": 83,
           "grade": "Strong Buy",
-          "rating_score": 5,
+          "rating_score": 6,
           "fundamentals_score": 8,
           "fundamentals": {
             "revenue_yoy_pct": null,
@@ -26117,7 +26116,7 @@
           "timeframe": "imminent",
           "trend_confidence": 80,
           "grade": "Strong Buy",
-          "rating_score": 7,
+          "rating_score": 5,
           "fundamentals_score": 7,
           "fundamentals": {
             "revenue_yoy_pct": null,
@@ -27327,7 +27326,7 @@
           "timeframe": "imminent",
           "trend_confidence": 82,
           "grade": "Strong Buy",
-          "rating_score": 5,
+          "rating_score": 6,
           "fundamentals_score": 8,
           "fundamentals": {
             "revenue_yoy_pct": null,
@@ -27456,7 +27455,7 @@
           "timeframe": "imminent",
           "trend_confidence": 82,
           "grade": "Strong Buy",
-          "rating_score": 7,
+          "rating_score": 5,
           "fundamentals_score": 6,
           "fundamentals": {
             "revenue_yoy_pct": null,
@@ -29747,7 +29746,7 @@
           "timeframe": "ongoing",
           "trend_confidence": 87,
           "grade": "Strong Buy",
-          "rating_score": 5,
+          "rating_score": 4,
           "fundamentals_score": 7,
           "fundamentals": {
             "revenue_yoy_pct": null,
@@ -29789,8 +29788,8 @@
           "category": "반도체/AI",
           "timeframe": "ongoing",
           "trend_confidence": 87,
-          "grade": "Buy",
-          "rating_score": 3,
+          "grade": "Strong Buy",
+          "rating_score": 5,
           "fundamentals_score": 7,
           "fundamentals": {
             "revenue_yoy_pct": null,
@@ -31172,7 +31171,7 @@
           "timeframe": "ongoing",
           "trend_confidence": 88,
           "grade": "Strong Buy",
-          "rating_score": 5,
+          "rating_score": 4,
           "fundamentals_score": 7,
           "fundamentals": {
             "revenue_yoy_pct": null,
@@ -32640,7 +32639,7 @@
           "timeframe": "ongoing",
           "trend_confidence": 85,
           "grade": "Strong Buy",
-          "rating_score": 7,
+          "rating_score": 5,
           "fundamentals_score": 6,
           "fundamentals": {
             "revenue_yoy_pct": null,
@@ -33328,7 +33327,7 @@
           "timeframe": "imminent",
           "trend_confidence": 72,
           "grade": "Strong Buy",
-          "rating_score": 7,
+          "rating_score": 5,
           "fundamentals_score": 6,
           "fundamentals": {
             "revenue_yoy_pct": null,
@@ -34194,7 +34193,7 @@
           "timeframe": "ongoing",
           "trend_confidence": 84,
           "grade": "Strong Buy",
-          "rating_score": 7,
+          "rating_score": 5,
           "fundamentals_score": 6,
           "fundamentals": {
             "revenue_yoy_pct": null,
@@ -35834,7 +35833,7 @@
           "timeframe": "ongoing",
           "trend_confidence": 82,
           "grade": "Strong Buy",
-          "rating_score": 7,
+          "rating_score": 5,
           "fundamentals_score": 6,
           "fundamentals": {
             "revenue_yoy_pct": 27.0,
